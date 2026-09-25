@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2a3838"/>
+  <line x1="80" y1="120" x2="1120" y2="120" stroke="#94e8e1" stroke-opacity=".22"/>
+  <line x1="80" y1="510" x2="1120" y2="510" stroke="#94e8e1" stroke-opacity=".22"/>
+
+  <text x="80" y="104" font-family="ui-monospace, Menlo, monospace"
+        font-size="20" letter-spacing="3" fill="#829694">FULL-STACK ENGINEER · CONTENT CREATOR · MUSICIAN</text>
+
+  <text x="80" y="300" font-family="Georgia, 'Times New Roman', serif"
+        font-size="128" fill="#94e8e1" letter-spacing="-3">Antar Chakma</text>
+
+  <text x="80" y="382" font-family="Helvetica, Arial, sans-serif"
+        font-size="30" fill="#a9bcba">I build digital products, create stories,</text>
+  <text x="80" y="424" font-family="Helvetica, Arial, sans-serif"
+        font-size="30" fill="#a9bcba">investigate ideas, and make music.</text>
+
+  <text x="80" y="556" font-family="ui-monospace, Menlo, monospace"
+        font-size="20" letter-spacing="2" fill="#829694">ANTARCHAKMA.GITHUB.IO</text>
+  <circle cx="1105" cy="549" r="6" fill="#e98e8b"/>
+</svg>
